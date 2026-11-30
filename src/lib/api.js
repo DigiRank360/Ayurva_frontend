@@ -1,7 +1,10 @@
 import axios from 'axios';
 
-export const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
+export const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5002/api';
 export const BASE_URL = API_URL.replace('/api', '');
+const isLocalHost = ['localhost', '127.0.0.1', '::1'].includes(window.location.hostname);
+const AFFILIATE_API_URL = import.meta.env.VITE_AFFILIATE_API_URL
+    || (isLocalHost ? 'http://localhost:5001/api' : API_URL);
 
 const api = axios.create({
     baseURL: API_URL,
@@ -17,7 +20,7 @@ export const getAffiliateReferralPolicy = async () => {
 };
 
 export const getAffiliatePackages = async () => {
-    const response = await api.get('/affiliate/packages');
+    const response = await api.get('/affiliate/public-packages');
     return response.data;
 };
 
@@ -50,6 +53,9 @@ export const recordAffiliateVideoProgress = async (sessionToken, milestone) => {
 // Request interceptor for adding auth token
 api.interceptors.request.use(
     (config) => {
+        if ((config.url || '').startsWith('/affiliate/')) {
+            config.baseURL = AFFILIATE_API_URL;
+        }
         const token = localStorage.getItem('token');
         if (token) {
             config.headers.Authorization = `Bearer ${token}`;

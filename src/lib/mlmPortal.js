@@ -2,6 +2,10 @@ const MLM_PORTAL_URL = import.meta.env.DEV
     ? 'http://localhost:5174'
     : (import.meta.env.VITE_MLM_PANEL_URL || '');
 
+const AFFILIATE_PORTAL_URL = import.meta.env.DEV
+    ? (import.meta.env.VITE_AFFILIATE_URL || 'http://localhost:5002')
+    : (import.meta.env.VITE_AFFILIATE_URL || '');
+
 export function getMlmPortalUrl({ register = false, referralCode = '' } = {}) {
     if (!MLM_PORTAL_URL) return null;
 
@@ -12,6 +16,5 @@ export function getMlmPortalUrl({ register = false, referralCode = '' } = {}) {
 }
 
 export function getAffiliatePortalUrl() {
-    if (!MLM_PORTAL_URL) return null;
-    return new URL('/affiliate', MLM_PORTAL_URL).toString();
+    return AFFILIATE_PORTAL_URL || null;
 }

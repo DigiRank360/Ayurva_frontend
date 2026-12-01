@@ -20,7 +20,7 @@ const steps = [
     {
         icon: UserRoundPlus,
         title: 'Join & Register',
-        description: 'Create a member account through the dedicated AyuvaPro Member Portal and complete the requested onboarding steps.',
+        description: 'Sign up as an Affiliate Partner through the AyuvaPro Affiliated Portal and complete the requested onboarding steps.',
     },
     {
         icon: Link2,
@@ -216,18 +216,6 @@ export default function ReferAndEarn() {
             >
                 {registrationUrl && loginUrl ? (
                     <div className="flex flex-col justify-center gap-3 px-4 sm:flex-row sm:flex-wrap">
-                        <a
-                            href={registrationUrl}
-                            className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-[#946000] px-6 py-3 text-sm font-bold text-white transition hover:bg-[#a97108] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f3d7aa] focus-visible:ring-offset-2 focus-visible:ring-offset-black"
-                        >
-                            Create Member Account <ArrowRight size={16} aria-hidden="true" />
-                        </a>
-                        <a
-                            href={loginUrl}
-                            className="inline-flex min-h-12 items-center justify-center rounded-lg border border-white/70 px-6 py-3 text-sm font-bold text-white transition hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f3d7aa] focus-visible:ring-offset-2 focus-visible:ring-offset-black"
-                        >
-                            Member Sign In
-                        </a>
                         {affiliatePortalUrl && (
                             <a
                                 href={affiliatePortalUrl}

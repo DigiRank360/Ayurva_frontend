@@ -77,7 +77,7 @@ const Header = () => {
   const navLinks = [
     { name: "Home", path: "/" },
     { name: "Shop All Products", path: "/shop" },
-    { name: "Combo Packages", path: "/combo-packages" },
+    // { name: "Combo Packages", path: "/combo-packages" },
     { name: "Refer & Earn", path: "/refer-and-earn" },
     { name: "About", path: "/about" },
     { name: "Contact", path: "/contact" },

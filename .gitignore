@@ -24,4 +24,10 @@ dist-ssr
 *.sw?
 node_modules/
 .env
+# Environment variables
+.env.local
+.env.example
+.env.development.local
+.env.test.local
+.env.production
 dist/

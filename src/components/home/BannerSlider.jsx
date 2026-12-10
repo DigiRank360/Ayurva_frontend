@@ -5,9 +5,10 @@ import { cn } from "@/lib/utils";
 import { getBanners } from "@/lib/api";
 import { getImageUrl } from "@/lib/utils";
 import useAsync from "@/hooks/useAsync";
-import ashwagandhaImg from "@/assets/banners/ashwagandha.png";
-import turmericImg from "@/assets/banners/turmeric.png";
-import tulsiImg from "@/assets/banners/tulsi.png";
+import ashwagandhaImg from "@/assets/banners/Artboard 7.jpg";
+import turmericImg from "@/assets/banners/Artboard 8.jpg";
+import tulsiImg from "@/assets/banners/Artboard 9.jpg";
+import artboard10 from "@/assets/banners/Artboard 10.jpg";
 
 const defaultSlides = [
   {
@@ -22,6 +23,10 @@ const defaultSlides = [
     _id: "slide-3",
     imageUrl: tulsiImg,
   },
+  {
+    _id: "slide-4",
+    imageUrl: artboard10,
+  }
 ];
 
 const BannerSlider = () => {
@@ -94,10 +99,10 @@ const BannerSlider = () => {
             />
           </picture>
 
-          <div className="absolute inset-0 bg-gradient-to-r from-[rgba(3,20,19,0.65)] via-[rgba(3,20,19,0.35)] to-[rgba(3,20,19,0.1)]" />
+          {/* <div className="absolute inset-0 bg-gradient-to-r from-[rgba(3,20,19,0.65)] via-[rgba(3,20,19,0.35)] to-[rgba(3,20,19,0.1)]" /> */}
 
-          <div className="absolute inset-0 z-20 flex items-center">
-            <div className="mx-auto w-full max-w-[1320px] px-4 sm:px-6 lg:px-8">
+          <div className="absolute inset-0 z-20 flex items-end pb-20">
+            <div className="mx-auto w-full max-w-[1320px] px-8 sm:px-6 lg:px-8">
               <div className="max-w-[640px] text-white">
                 <div className="mt-3 flex flex-wrap items-center gap-2 sm:mt-7 sm:gap-3">
                   <Link
@@ -108,7 +113,7 @@ const BannerSlider = () => {
                   </Link>
                   <Link
                     to="/combo-packages"
-                    className="inline-flex items-center justify-center rounded-full border border-white/60 bg-white/10 px-4 py-2.5 text-[9px] font-bold uppercase tracking-[0.16em] text-white shadow-sm backdrop-blur-sm transition hover:bg-white/20 sm:px-7 sm:py-3 sm:text-[10px] sm:tracking-[0.2em]"
+                    className="inline-flex items-center justify-center rounded-full border border-black/60 bg-white/10 px-4 py-2.5 text-[9px] font-bold uppercase tracking-[0.16em] text-black shadow-sm backdrop-blur-sm transition hover:bg-white/20 sm:px-7 sm:py-3 sm:text-[10px] sm:tracking-[0.2em]"
                   >
                     Explore Combo Packages
                   </Link>

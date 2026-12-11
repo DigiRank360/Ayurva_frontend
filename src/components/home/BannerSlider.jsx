@@ -5,10 +5,10 @@ import { cn } from "@/lib/utils";
 import { getBanners } from "@/lib/api";
 import { getImageUrl } from "@/lib/utils";
 import useAsync from "@/hooks/useAsync";
-import ashwagandhaImg from "@/assets/banners/Artboard 7.jpg";
-import turmericImg from "@/assets/banners/Artboard 8.jpg";
-import tulsiImg from "@/assets/banners/Artboard 9.jpg";
-import artboard10 from "@/assets/banners/Artboard 10.jpg";
+import ashwagandhaImg from "@/assets/banners/Artboard 7.jpeg";
+import turmericImg from "@/assets/banners/Artboard 8.jpeg";
+import tulsiImg from "@/assets/banners/Artboard 9.jpeg";
+import artboard10 from "@/assets/banners/Artboard 10.jpeg";
 
 const defaultSlides = [
   {
@@ -101,7 +101,7 @@ const BannerSlider = () => {
 
           {/* <div className="absolute inset-0 bg-gradient-to-r from-[rgba(3,20,19,0.65)] via-[rgba(3,20,19,0.35)] to-[rgba(3,20,19,0.1)]" /> */}
 
-          <div className="absolute inset-0 z-20 flex items-end pb-20">
+          <div className="absolute inset-0 z-20 flex items-center">
             <div className="mx-auto w-full max-w-[1320px] px-8 sm:px-6 lg:px-8">
               <div className="max-w-[640px] text-white">
                 <div className="mt-3 flex flex-wrap items-center gap-2 sm:mt-7 sm:gap-3">
